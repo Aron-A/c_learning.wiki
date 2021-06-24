@@ -14,3 +14,16 @@ Ela reflete, parcialmente, em sua estrutura o modo como computadores operam
 | register | return |     short    |     signed     |  sizeof  |  static  |
 |  struct  | switch |    typedef   |      union     | unsigned |     v    |
 | volatile |  while | inline (C99) | restrict (C99) |          |          |
+
+### Declaração de Variáveis
+
+Basicamente: **tipo** **identificadores**;
+
+`int a;
+int b;
+float d;`
+
+Podem ser declaradas em Conjunto
+
+`int a,b; float d,erro;`
+
